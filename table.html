@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Timetable</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif
+    }
+
+    h1 {
+      color: white;
+      background: burlywood;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 20px auto;
+      text-align: center;
+      max-width: 600px;
+    }
+
+    table {
+      width: 95%;
+      max-width: 1000px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      font-size: 16px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+      word-wrap: break-word;
+    }
+
+    .free {
+      background-color: #C6F4D6; /* Light green */
+    }
+    .homework {
+      background-color: #F7DC6F; /* Yellow */
+    }
+    .exam {
+      background-color: #FFC0CB; /* Pink */
+    }
+
+    p {
+      text-align: center;
+    }
+
+    ol {
+      columns: 3;
+      max-width: 90%;
+      margin: 0 auto;
+    }
+
+
+          footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 14px;
+      color: gray;
+      padding: 10px;
+    }
+
+
+   
+  </style>
+</head>
+<body>
+  <h1>Weekly Timetable</h1>
+  <div style="overflow-x:auto;">
+    <table>
+      <tr>
+        <th>Day/Time</th>
+        <th>8:00-9:00</th>
+        <th>9:00-10:00</th>
+        <th>10:00-11:00</th>
+        <th>11:00-12:00</th>
+        <th>12:00-1:00</th>
+        <th>1:00-2:00</th>
+        <th>2:00-3:00</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Math</td>
+        <td class="homework">Science (HW due)</td>
+        <td>English</td>
+        <td class="free">Free Period</td>
+        <td>Lunch</td>
+        <td>History</td>
+        <td>Geography</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>English</td>
+        <td>Math</td>
+        <td class="exam">Science Exam</td>
+        <td>History</td>
+        <td>Lunch</td>
+        <td class="free">Free Period</td>
+        <td>Geography</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td class="homework">Math (HW due)</td>
+        <td>Science</td>
+        <td>English</td>
+        <td>Geography</td>
+        <td>Lunch</td>
+        <td>History</td>
+        <td class="free">Free Period</td>
+      </tr>
+      <tr>
+        <td>Thursday</td>
+        <td>History</td>
+        <td>Geography</td>
+        <td class="exam">Math Exam</td>
+        <td>English</td>
+        <td>Lunch</td>
+        <td>Science</td>
+        <td class="homework">History (HW due)</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Geography</td>
+        <td>History</td>
+        <td>English</td>
+        <td class="free">Free Period</td>
+        <td>Lunch</td>
+        <td class="homework">Science (HW due)</td>
+        <td>Math</td>
+      </tr>
+    </table>
+  </div>
+
+  <br>
+  <p><i><b>The boxes are highlighted in three colours:</b></i></p>
+  <br>
+  <ol>
+    <li>Light green colour shows free period</li>
+    <li>Yellow colour shows homework checking</li>
+    <li>Pink colour shows exams</li>
+  </ol>
+
+    <footer>
+    © 2025 Student Project – Weekly Timetable
+  </footer>
+</body>
+</html>
